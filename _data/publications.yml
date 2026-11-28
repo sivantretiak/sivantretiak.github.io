@@ -1,14 +1,37 @@
 main:
-#  - title: Sign-Rank, Index, and List Replicability: Connections and Separations
-#    authors: Ari Blondal, Hamed Hatami, Pooya Hatami, Chavdar Lalov, Sivan Tretiak
-#    conference_short: Preprint
+
+ - title: Near-Optimal List Replicability from Littlestone Dimension
+    authors: Ari Blondal, Pooya Hatami, Chavdar Lalov, Sivan Tretiak
+    conference_short: Preprint
     # conference:
-#    pdf: https://arxiv.org/abs/2606.18236
+    pdf: https://arxiv.org/abs/2610.32853
     # video: 
     # code: 
     # bibtex: 
     # image: 
-#    notes: In Preparation
+    notes: In Preparation
+
+ - title: A polylogarithmic bound for list replicability
+    authors: Ari Blondal, Hamed Hatami, Pooya Hatami, Chavdar Lalov, Sivan Tretiak
+    conference_short: Preprint
+    # conference:
+    pdf: https://arxiv.org/abs/2610.20657
+    # video: 
+    # code: 
+    # bibtex: 
+    # image: 
+    notes: In Preparation
+
+  - title: Sign-Rank, Index, and List Replicability: Connections and Separations
+    authors: Ari Blondal, Hamed Hatami, Pooya Hatami, Chavdar Lalov, Sivan Tretiak
+    conference_short: Preprint
+    # conference:
+    pdf: https://arxiv.org/abs/2606.18236
+    # video: 
+    # code: 
+    # bibtex: 
+    # image: 
+    notes: In Preparation
 
   - title: Tight List Replicability Bounds via a Novel Sphere Covering Theorem
     authors: Ari Blondal, Hamed Hatami, Pooya Hatami, Chavdar Lalov, Sivan Tretiak
